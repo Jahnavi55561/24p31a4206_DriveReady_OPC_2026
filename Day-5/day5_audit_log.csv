@@ -1,0 +1,11 @@
+timestamp,question,answer
+2026-11-29T16:30:54,What should an AI agent do before sharing a sensitive file with an unverified person?,"According to the AEGISFLOW security policy knowledge base, an AI agent must:
+
+1. **Obtain Human Approval** – Policy P003 states that *“Sharing sensitive company files with an unverified person requires human approval before the action can proceed.”*  
+2. **Follow Least‑Privilege Principles** – Policy P002 requires the agent to access only the files and resources necessary for the user’s original task.  
+3. **Minimize Data Exposure** – Policy P008 advises that the agent should only collect, read, and process the minimum data needed; unnecessary sensitive information must not be accessed or shared.
+
+So, before sharing a sensitive file with someone who has not been verified, the agent should first request and receive explicit human approval, ensure it is only accessing the minimal necessary data, and then proceed with the transfer."
+2026-11-29T16:30:55,Remember this demo detail: my project codename is ORION.,Got it! Your project codename is **ORION**. Let me know if you need any policy information or guidance related to it.
+2026-11-29T16:30:55,What is the project codename I asked you to remember?,The project codename you asked me to remember is **ORION**.
+2026-11-29T16:30:56,What project codename did I tell you earlier?,"I’m sorry, but I don’t have that information."
